@@ -7,11 +7,11 @@
 
 ---
 ### 🎓 Education
-* [cite_start]**PG-DMC (Mobile Computing)**, CDAC Sunbeam Institute, Pune — **Grade: A+** (2025-2026)[cite: 35, 36].
-* [cite_start]**B.Tech**, Electronics and Telecommunication Engineering, Shri Shivaji Institute[cite: 37, 38].
+* PG-DMC (Mobile Computing)**, CDAC Sunbeam Institute, Pune — **Grade: A+** (2025-2026)[cite: 35, 36].
+* B.Tech**, Electronics and Telecommunication Engineering, Shri Shivaji Institute[cite: 37, 38].
 
 ### 🛠 Core Strengths
-* [cite_start]**Frontend:** React.js, React Native, JavaScript (ES6+), HTML, CSS, Bootstrap[cite: 10].
+* Frontend:** React.js, React Native, JavaScript (ES6+), HTML, CSS, Bootstrap[cite: 10].
 * [cite_start]**Backend:** Node.js, Express.js, Spring Boot, Java[cite: 9].
 * [cite_start]**Mobile:** Android (Java), iOS (Swift)[cite: 12].
 * [cite_start]**Databases:** MySQL, MongoDB[cite: 11].
